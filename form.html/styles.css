@@ -1,0 +1,27 @@
+.parent{
+  display:flex;
+  align-items: center;
+  justify-self: center;
+}
+form{
+  height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  
+  gap: 10px;
+  width: 600px;
+  background-color: rgb(137, 235, 204);
+  border-radius: 20px;
+  
+}
+button{
+  background-color: rgb(232, 152, 66);
+  color: white;
+  transition: all 1s ease-in-out;
+  height: 40px;
+  width: 300px;
+  border: none;
+  border-radius: 10px;
+}

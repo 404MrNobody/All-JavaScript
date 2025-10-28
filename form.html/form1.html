@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>FORM1</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="parent">
+    <form onsubmit="handleFormSubmit(event)">
+      <h1>ENTER YOUR DETAILS</h1>
+      <div>
+      <label>Enter your name</label></br>
+      <input type ="text" placeholder="enter your name" name="user-name"> </br>
+      </div>
+      <div>
+      <label>Pnone Number</label></br>
+      <input type="number" placeholder="Phone Number" name="123455"></br> 
+      </div>
+      <div>
+        <label>Gender</label></br>
+        <input type ="text" placeholder=" Gender" name="Male"></br>
+      </div>
+      <div>
+        <button type="submit">SUBMIT</button>
+      </div>
+    </form>
+  </div>
+  <div id="form-entries">
+
+  </div>
+  <script src="./app.js"></script>
+</body>
+</html>
